@@ -1,7 +1,7 @@
 {
-  "code_version": 25,
+  "code_version": 26,
   "code_zip": "https://raw.githubusercontent.com/aolcontable/descargador-fe-dian/main/codigo.zip",
   "runtime_version": 1,
   "full_zip": "",
-  "notas": "v25 · Ya puedes iniciar sesión con tu cuenta de AOL. Por un tiempo la app sigue funcionando sin cuenta; después necesitará una suscripción de AOL Consultoría."
+  "notas": "v26 · Los rangos largos ya bajan completos: la app consulta a la DIAN mes por mes (antes, pedir desde 2023 solo traía el último año)."
 }
