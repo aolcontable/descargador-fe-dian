@@ -1,7 +1,7 @@
 {
-  "code_version": 27,
+  "code_version": 28,
   "code_zip": "https://raw.githubusercontent.com/aolcontable/descargador-fe-dian/main/codigo.zip",
   "runtime_version": 1,
   "full_zip": "",
-  "notas": "v27 · La consulta a la DIAN la entrega el servidor de AOL junto con la licencia. Para descargar hay que iniciar sesión con la cuenta de AOL."
+  "notas": "v28 · Las actualizaciones llegan por el servidor de AOL con tu sesión: cuando haya una versión nueva, la app te avisa y se usa al volver a abrirla."
 }
